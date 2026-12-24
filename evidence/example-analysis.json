@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "event_type": "email_analysis",
+  "attachment_count": 0,
+  "html_http_link_count": 1,
+  "link_mismatch_count": 1,
+  "link_mismatches": [
+    {
+      "display_host": "signature[.]example[.]net",
+      "href_host": "portal[.]example[.]org"
+    }
+  ],
+  "admin_request": true,
+  "simulation_marker_count": 3,
+  "simulation_markers": [
+    "explicit_simulation_boundary",
+    "signature_placeholder",
+    "documentation_ip_in_claimed_route"
+  ],
+  "documentation_ips": [
+    "192[.]0[.]2[.]12"
+  ],
+  "declared_authentication": {
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "arc": "pass"
+  },
+  "authentication_verified": false,
+  "assessment": "simulation_indicators_present",
+  "parse_warnings": [],
+  "limitations": [
+    "Offline heuristics; no DNS, signature, reputation or redirect verification.",
+    "Exact-host comparison can flag benign aliases and tracking links.",
+    "Campaign-context markers are review signals, not authorization proof.",
+    "No supported signal does not mean safe."
+  ]
+}

@@ -1,0 +1,7 @@
+index=email_security sourcetype="email_analysis:json"
+| spath
+| search event_type="email_analysis" schema_version="1.0"
+| eval mismatch_count=tonumber(link_mismatch_count), admin_flag=lower(tostring(admin_request)), marker_count=tonumber(simulation_marker_count)
+| where mismatch_count>0 AND (admin_flag="true" OR admin_flag="1")
+| eval detection_id="PH-01", review_priority=if(marker_count>0,"verify simulation authorization","analyst review")
+| table _time detection_id review_priority mismatch_count admin_flag marker_count attachment_count assessment

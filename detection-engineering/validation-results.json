@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "engine": "python_reference_predicates",
+  "signals": [
+    {
+      "detection_id": "PH-01",
+      "signal": "misleading_host_and_administrative_context",
+      "evidence": {
+        "link_mismatch_count": 1,
+        "admin_request": true
+      },
+      "review_context": "verify simulation authorization"
+    },
+    {
+      "detection_id": "PH-02",
+      "signal": "header_metadata_review",
+      "evidence": {
+        "simulation_marker_count": 3
+      },
+      "review_context": "validate campaign authorization"
+    }
+  ]
+}

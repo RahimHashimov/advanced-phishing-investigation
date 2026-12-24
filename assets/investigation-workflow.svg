@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
+<title id="title">Investigation workflow</title><desc id="desc">Message evidence branches into authentication, content and intelligence analysis, then correlation, risk assessment and detection design.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="#a9c5e1"/></marker></defs>
+<rect x="1" y="1" width="1198" height="548" rx="20" fill="#101e30" stroke="#30455b"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="34" y="44" font-size="26" font-weight="700" fill="#eaf4ff">Investigation workflow</text>
+<path d="M600 154 V177 H205 V200" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M600 154 V200" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M600 177 H995 V200" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M205 292 V322 H600" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M995 292 V322 H600" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600 292 V350" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M600 430 V449 H390 V466" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M600 449 H810 V466" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="430" y="72" width="340" height="82" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="600.0" y="106" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">Email evidence</text>
+<text x="600.0" y="132" text-anchor="middle" font-size="17" fill="#bcd4eb">RFC 5322 headers and MIME</text>
+<rect x="30" y="200" width="350" height="92" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="205.0" y="234" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">Header and routing</text>
+<text x="205.0" y="260" text-anchor="middle" font-size="17" fill="#bcd4eb">Authentication inconsistencies</text>
+<text x="205.0" y="282" text-anchor="middle" font-size="17" fill="#bcd4eb">Transport metadata</text>
+<rect x="425" y="200" width="350" height="92" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="600.0" y="234" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">MIME / HTML</text>
+<text x="600.0" y="260" text-anchor="middle" font-size="17" fill="#bcd4eb">Link-label vs. actual href</text>
+<text x="600.0" y="282" text-anchor="middle" font-size="17" fill="#bcd4eb">Administrative pretext</text>
+<rect x="820" y="200" width="350" height="92" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="995.0" y="234" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">Threat intelligence</text>
+<text x="995.0" y="260" text-anchor="middle" font-size="17" fill="#bcd4eb">Historical vendor results</text>
+<text x="995.0" y="282" text-anchor="middle" font-size="17" fill="#bcd4eb">Artifact-specific reputation</text>
+<rect x="400" y="350" width="400" height="80" rx="12" fill="#153b3a" stroke="#6ac7b2" stroke-width="1.6"/>
+<text x="600.0" y="384" text-anchor="middle" fill="#ecfffa" font-size="22" font-weight="700">Evidence correlation</text>
+<text x="600.0" y="410" text-anchor="middle" font-size="17" fill="#bbebe1">Combine independent observations</text>
+<rect x="210" y="466" width="360" height="70" rx="12" fill="#3d2c22" stroke="#d4a669" stroke-width="1.6"/>
+<text x="390.0" y="500" text-anchor="middle" fill="#fff0d6" font-size="22" font-weight="700">Phishing-risk assessment</text>
+<text x="390.0" y="526" text-anchor="middle" font-size="17" fill="#eacda9">Message-level findings</text>
+<rect x="630" y="466" width="360" height="70" rx="12" fill="#3d2c22" stroke="#d4a669" stroke-width="1.6"/>
+<text x="810.0" y="500" text-anchor="middle" fill="#fff0d6" font-size="22" font-weight="700">Detection design</text>
+<text x="810.0" y="526" text-anchor="middle" font-size="17" fill="#eacda9">PH-01 and PH-02</text>
+</g></svg>

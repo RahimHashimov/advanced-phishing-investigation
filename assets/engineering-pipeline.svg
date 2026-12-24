@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Offline analysis and detection pipeline</title><desc id="desc">Implemented offline analysis produces JSON events. Local rule evaluation is tested; Splunk is integration design.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="#a9c5e1"/></marker></defs>
+<rect x="1" y="1" width="1198" height="428" rx="20" fill="#101e30" stroke="#30455b"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="34" y="44" font-size="26" font-weight="700" fill="#eaf4ff">Offline analysis and detection pipeline</text>
+<path d="M365 139 H436" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M765 139 H836" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1000 181 V210 H400 V238" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1000 181 V238" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<path d="M400 320 V352 H600 V372" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1000 320 V352 H600" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<rect x="30" y="97" width="335" height="84" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="197.5" y="131" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">Email fixture</text>
+<text x="197.5" y="157" text-anchor="middle" font-size="17" fill="#bcd4eb">Local, redacted EML</text>
+<rect x="436" y="97" width="329" height="84" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="600.5" y="131" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">Python MIME parser</text>
+<text x="600.5" y="157" text-anchor="middle" font-size="17" fill="#bcd4eb">Evidence extraction</text>
+<rect x="836" y="97" width="334" height="84" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="1003.0" y="131" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">Normalized JSON</text>
+<text x="1003.0" y="157" text-anchor="middle" font-size="17" fill="#bcd4eb">Structured review fields</text>
+<rect x="220" y="238" width="360" height="82" rx="12" fill="#153b3a" stroke="#6ac7b2" stroke-width="1.6"/>
+<text x="400.0" y="272" text-anchor="middle" fill="#ecfffa" font-size="22" font-weight="700">Local rule evaluator</text>
+<text x="400.0" y="298" text-anchor="middle" font-size="17" fill="#bbebe1">Implemented and tested</text>
+<rect x="820" y="238" width="350" height="82" rx="12" fill="#263141" stroke="#96a8c0" stroke-width="1.6"/>
+<text x="995.0" y="272" text-anchor="middle" fill="#eef2f8" font-size="22" font-weight="700">Splunk SPL</text>
+<text x="995.0" y="298" text-anchor="middle" font-size="17" fill="#becbdd">Proposed SIEM integration</text>
+<rect x="420" y="372" width="360" height="46" rx="12" fill="#3d2c22" stroke="#d4a669" stroke-width="1.6"/>
+<text x="600.0" y="406" text-anchor="middle" fill="#fff0d6" font-size="22" font-weight="700">Analyst review signals</text>
+</g></svg>

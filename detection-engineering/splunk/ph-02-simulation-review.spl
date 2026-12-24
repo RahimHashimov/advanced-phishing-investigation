@@ -1,0 +1,8 @@
+index=email_security sourcetype="email_analysis:json"
+| spath
+| search event_type="email_analysis" schema_version="1.0"
+| spath path=simulation_markers{} output=marker_class
+| eval marker_count=tonumber(simulation_marker_count)
+| where marker_count>0
+| eval detection_id="PH-02", review_priority="validate authorization; do not auto-suppress"
+| table _time detection_id review_priority marker_count marker_class link_mismatch_count assessment

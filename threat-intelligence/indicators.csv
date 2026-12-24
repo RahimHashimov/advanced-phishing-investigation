@@ -1,0 +1,9 @@
+indicator_type,defanged_value,context,recorded_disposition,handling
+domain,docsign[.]com,Visible domain in original email,Historical negative or suspicious categories,Review policy and fresh context before any block
+domain,aws[.]amazon[.]com,Actual href host and claimed sender domain,Scanner-clean in historical observation,Do not blanket-block shared legitimate infrastructure
+ipv4,148[.]163[.]158[.]122,Claimed originating IP,VirusTotal clean at lookup time,Do not block solely on this sample
+ipv4,192[.]0[.]2[.]12,Claimed documentation-range relay address,TEST-NET-1 documentation range,Simulation evidence only
+ipv4,35[.]157[.]26[.]135,IPQS historical resolution for referenced domain,Infrastructure observable only,Revalidate association before investigation
+ipv4,63[.]176[.]8[.]218,Earlier URLScan observation,Historical infrastructure observable only,Revalidate association before investigation
+marker,SimEngine,MIME boundary fragment,Explicit campaign-context marker,Check authorized simulation scope
+marker,grayarea-promo,Campaign identifier fragment,Simulation-like marker,Correlate internally with full private identifier

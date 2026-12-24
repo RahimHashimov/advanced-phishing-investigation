@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Detection engineering</title><desc id="desc">Independent content and header/metadata predicates create review signals for analyst triage.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="#a9c5e1"/></marker></defs>
+<rect x="1" y="1" width="1198" height="388" rx="20" fill="#101e30" stroke="#30455b"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="34" y="44" font-size="26" font-weight="700" fill="#eaf4ff">Detection engineering</text>
+<path d="M400 150 H450" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M750 150 H840" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M990 189 V215 H205 V238" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M990 189 V215 H600 V238" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="40" y="108" width="360" height="81" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="220.0" y="142" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">EML evidence</text>
+<text x="220.0" y="168" text-anchor="middle" font-size="17" fill="#bcd4eb">Local case extraction</text>
+<rect x="450" y="108" width="300" height="81" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="600.0" y="142" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">Python analyzer</text>
+<text x="600.0" y="168" text-anchor="middle" font-size="17" fill="#bcd4eb">MIME and headers</text>
+<rect x="840" y="108" width="330" height="81" rx="12" fill="#172f49" stroke="#68a8e8" stroke-width="1.6"/>
+<text x="1005.0" y="142" text-anchor="middle" fill="#eaf4ff" font-size="22" font-weight="700">JSON enrichment</text>
+<text x="1005.0" y="168" text-anchor="middle" font-size="17" fill="#bcd4eb">Normalized event schema</text>
+<rect x="30" y="238" width="350" height="82" rx="12" fill="#153b3a" stroke="#6ac7b2" stroke-width="1.6"/>
+<text x="205.0" y="272" text-anchor="middle" fill="#ecfffa" font-size="22" font-weight="700">PH-01</text>
+<text x="205.0" y="298" text-anchor="middle" font-size="17" fill="#bbebe1">Content and context review</text>
+<rect x="425" y="238" width="350" height="82" rx="12" fill="#153b3a" stroke="#6ac7b2" stroke-width="1.6"/>
+<text x="600.0" y="272" text-anchor="middle" fill="#ecfffa" font-size="22" font-weight="700">PH-02</text>
+<text x="600.0" y="298" text-anchor="middle" font-size="17" fill="#bbebe1">Header and metadata review</text>
+<rect x="820" y="238" width="350" height="82" rx="12" fill="#3d2c22" stroke="#d4a669" stroke-width="1.6"/>
+<text x="995" y="271" text-anchor="middle" font-size="22" font-weight="700" fill="#fff0d6">Analyst review</text>
+<text x="995" y="296" text-anchor="middle" font-size="17" fill="#eacda9">Independent signals retained</text>
+<path d="M205 320 V350 H995 V322" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M600 320 V350" fill="none" stroke="#a9c5e1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

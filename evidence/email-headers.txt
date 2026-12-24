@@ -1,0 +1,25 @@
+PH-001 | Public analytical excerpt. Values abbreviated or defanged.
+Not a verbatim EML or a verified transport trace.
+
+Authentication-Results:
+  spf=pass; dkim=pass; dmarc=pass; arc=pass
+  (embedded claims, verification not established)
+DKIM-Signature:
+  d=aws[.]amazon[.]com; bh=[obvious example placeholder]; b=[example placeholder]
+ARC-Seal / ARC-Message-Signature:
+  [simulation placeholder values]
+Received:
+  first claimed IP 148[.]163[.]158[.]122
+  second claimed IP 192[.]0[.]2[.]12 (TEST-NET-1)
+  recorded inter-hop gap: 2 seconds
+Content-Type:
+  multipart/alternative; boundary=[SimEngine marker; identifier removed]
+X-Campaign-ID:
+  [redacted campaign identifier with simulation-like marker]
+HTML observation:
+  visible label: docsign[.]com
+  actual href host: aws[.]amazon[.]com
+  original path and query token omitted
+Attachments: 0
+
+No cryptographic verification was performed on the public excerpt.

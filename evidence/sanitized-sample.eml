@@ -1,0 +1,21 @@
+From: Example Partner <sender@example.org>
+To: Analyst <analyst@example.net>
+Subject: PH-001 redacted regression fixture
+Date: Sun, 19 Apr 2026 10:45:10 +0000
+Message-ID: <ph-001@example.org>
+Received: from relay.example.org ([192.0.2.12]) by gateway.example.net; Sun, 19 Apr 2026 10:45:12 +0000
+Authentication-Results: gateway.example.net; spf=pass; dkim=pass; dmarc=pass; arc=pass
+DKIM-Signature: v=1; d=example.org; s=test; bh=ExamplePlaceholder; b=ExamplePlaceholder
+ARC-Seal: i=1; d=example.org; b=SimulationPlaceholder
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="SimEngine-PH001"
+
+--SimEngine-PH001
+Content-Type: text/plain; charset=UTF-8
+
+Defensive test fixture only. Administrative settings verification is an observed theme.
+--SimEngine-PH001
+Content-Type: text/html; charset=UTF-8
+
+<html><body><p>Defensive test fixture only: verify administrative settings (theme).</p><p><a href="https://portal.example.org/regression">signature.example.net</a></p></body></html>
+--SimEngine-PH001--
